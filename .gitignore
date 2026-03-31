@@ -1,0 +1,7 @@
+.env
+chroma_db/
+doc_registry.json
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
